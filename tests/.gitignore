@@ -1,0 +1,22 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Byte-compiled files and packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Testing / cache
+.pytest_cache/
+.coverage
+
+# C++ build artifacts
+*.o
+*.out
+*.exe
